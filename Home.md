@@ -20,6 +20,8 @@ We plan to provide two interfaces for this generator and implement them with Rea
 4. The download and get URL region
 * Below the modification and preview region, there are two buttons displaying "Download" and "Get the URL". Users can either choose to Download the image to their disks or get the URL of the image for further uses via the online service interface. Clicking "Download" will download the image to users' disks. Clicking "Get the URL" will display the URL for this image under those two buttons. 
 
+_Note: Since the URL feature is related to the second interface, it may count as an advanced feature when doing the implementation._
+
 ### Implementation Details
 1. The main and theme page
 * The main page contains an instruction to tell users to choose a theme. Themes' names are written on buttons and once users click them, `onClick` will make it jump to the page showing templates. So each theme should be a component in React.
@@ -48,11 +50,14 @@ We plan to provide two interfaces for this generator and implement them with Rea
 * The other button displays "Get the URL" and once users click on it, `onClick` will generate the URL for this image by putting the blocklet address, template id recorded before, and all the parameters related to the text, the small image, and the whole template in order. 
 * Note that if the values are default ones, the generated URL will not include them. 
 
+_Note: The details for generating this URL will be determined based on the second interface._
+
 ### Advanced Features
 1. Things related to users' experience
 * On the main page, besides several themes, add a button "Upload" so that users can upload their own templates to get started.
 * After uploading, it will jump to the playground page as before.
 * On the playground page, add a button "Add an image above" so that users can add small images to their templates. 
-2. Things related to the development
-* Use React server-side-rendering so that images are generated on the server. As a result, when users want to use it via the online service interface, it has been already generated.
+2. Things related to the development and the second interface
+* Use React server-side-rendering so that images are generated on the server. 
+* If users choose to get the URL, generate those images, especially the new templates created by users, on the server and put them into the cache. As a result, the next time when users use the URL, the server doesn't need to generate it again.
 
