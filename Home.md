@@ -52,6 +52,11 @@ _Note: Since the URL feature is related to the second interface, it may count as
 
 _Note: The details for generating this URL will be determined based on the second interface._
 
+### Preview of Pages
+![Main page](https://i.ibb.co/TLMhF6q/IMG-0637.jpg)
+![Theme page](https://i.ibb.co/yVxH0Cr/IMG-0638.jpg)
+![Playground page](https://i.ibb.co/GkHL1kB/IMG-0639.jpg)
+
 ### Advanced Features
 1. Things related to users' experience
 * On the main page, besides several themes, add a button "Upload" so that users can upload their own templates to get started.
